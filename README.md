@@ -2,9 +2,19 @@
 
 I started at Pitney Bowes troubleshooting logistics software. Later, I led the North American contact center migration and taught the people who would use the new system to write their own tests.
 
-When we automated manual tasks, I built an Excel and VBA tracker to see how often people used the new tools and how much time they got back. You can try that kind of analysis below.
+When we automated manual tasks, I built an Excel and VBA tracker to see how often people used the new tools and how much time they got back. Both projects below use fictional companies and synthetic data.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/errusch/) &nbsp; · &nbsp; [Explore the dashboard](https://errusch.github.io/automation-roi/) &nbsp; · &nbsp; [Read the two-page brief](https://errusch.github.io/automation-roi/case-study.pdf)
+[Connect on LinkedIn](https://www.linkedin.com/in/errusch/) &nbsp; · &nbsp; [Automation dashboard](https://errusch.github.io/automation-roi/) &nbsp; · &nbsp; [ROI brief](https://errusch.github.io/automation-roi/case-study.pdf)
+
+[![Midnight Cutover • Enterprise SaaS implementation • Run the launch review](midnight.svg)](https://errusch.github.io/saas-implementation/)
+
+## Would you go live with 34 of 36 tests passing?
+
+A shipment request changes hands at 11:58 p.m. The alert arrives eight minutes late. At another port, 28 open tickets are missing.
+
+**[Make the launch decision](https://errusch.github.io/saas-implementation/)** for three Great Lakes support desks. Choose who switches, [trace the late alert to its requirement](https://errusch.github.io/saas-implementation/#requirements/BR02) and rerun the failed tests. Then [check which desk still needs help](https://errusch.github.io/saas-implementation/#adoption) four weeks later.
+
+[Project brief · PDF](https://errusch.github.io/saas-implementation/brief.pdf) &nbsp; · &nbsp; [Implementation workbook · Excel](https://errusch.github.io/saas-implementation/implementation.xlsx) &nbsp; · &nbsp; [Project files](https://github.com/errusch/saas-implementation)
 
 ## You have $13,000 left. Which project gets it?
 

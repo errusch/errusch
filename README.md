@@ -1,25 +1,27 @@
-# Eric Rusch
+[![Eric Rusch • Business systems analysis, implementation and process improvement. Open the automation ROI case study.](profile.svg)](https://errusch.github.io/automation-roi/)
 
-**Business systems analysis · Enterprise software implementation · Process improvement**
+**What happens when the invoice doesn’t match?** That’s the kind of question I’d ask before automating a workflow. I work with frontline teams and developers to turn exceptions into requirements, test the changes and measure what happens after launch.
 
-I work with the people who use a system to understand where work slows down. I turn those observations into requirements and acceptance tests, then track how the changes perform after launch.
+[LinkedIn](https://www.linkedin.com/in/errusch/) · [Live dashboard](https://errusch.github.io/automation-roi/) · [Two-page case study (PDF)](https://errusch.github.io/automation-roi/case-study.pdf)
 
-At Pitney Bowes, I led a North American contact center migration and trained business users to write and test their own use cases. On a separate group of automation projects, I built Excel and VBA reporting to show how often teams used the automations and how much time they saved.
+## Which workflows would you automate with $45,000?
 
-## Featured case study · Automation ROI
+A distributor has six candidates. Order entry looks like a better investment than returns on its own. Put the projects together and the budget changes the answer.
 
-**Which workflows should a distributor automate with $45,000?**
+[![Explore the automation dashboard and adjust the assumptions](https://raw.githubusercontent.com/errusch/automation-roi/main/dashboard.png)](https://errusch.github.io/automation-roi/)
 
-[Open the interactive dashboard](https://errusch.github.io/automation-roi/) · [Read the two-page case study](https://errusch.github.io/automation-roi/case-study.pdf) · [Review the SQL and tests](https://github.com/errusch/automation-roi)
+**Try the low-adoption scenario.** Moving from 80% adoption to 55% drops one workflow from the plan and frees up $13,000 of the setup budget. The company, data and projections are fictional.
 
-[![Automation ROI dashboard with a cumulative value chart and adjustable business assumptions](https://raw.githubusercontent.com/errusch/automation-roi/main/dashboard.png)](https://errusch.github.io/automation-roi/)
+| Follow the decision | What to look for |
+| --- | --- |
+| [Process maps and acceptance tests](https://errusch.github.io/automation-roi/#workflows/invoice) | How a duplicate invoice gets held for review |
+| [SQL analysis](https://github.com/errusch/automation-roi/blob/main/analysis/baseline.sql) | Which cases actually qualify for automation |
+| [Model and checks](https://github.com/errusch/automation-roi/tree/main/tests) | Why the base case misses payback in month seven by just $60 |
 
-Try changing adoption from 80% to 55%. One project drops out of the recommendation, freeing up $13,000 of the setup budget. The [invoice workflow](https://errusch.github.io/automation-roi/#workflows/invoice) shows how a team could test the proposed change before rollout. The company, data and projected results are fictional.
+## What I've worked on
 
-## Areas of practice
+- **Enterprise rollouts** · At Pitney Bowes, I led a North American contact center migration and trained business users to write and test their own use cases.
+- **Process automation** · I made business decisions for four to six concurrent automation projects. I built Excel and VBA reporting so executives could see how often teams used the automations and how much time they saved.
+- **Client discovery** · At Rusch Consulting, I interviewed stakeholders, mapped workflows and presented recommendations to executives.
 
-- **Business analysis** · Stakeholder interviews, process maps, user stories and acceptance criteria
-- **Implementation** · User acceptance testing, defect triage, rollout planning and production support
-- **Measurement** · SQL, Excel/VBA, Power BI and adoption reporting
-
-[LinkedIn](https://www.linkedin.com/in/errusch/)
+**Tools and methods** · SQL, Excel/VBA, Power BI, Jira, Visio, process mapping and user acceptance testing

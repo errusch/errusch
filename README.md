@@ -4,9 +4,17 @@ I started at Pitney Bowes troubleshooting logistics software and eventually led 
 
 On the automation side, I was the business decision maker for four to six projects at a time. I’d sit with the agents to see what they were doing manually and review problems with the developers during testing. I built a tracker in Excel with VBA so that after we went live, I could show executives each week how often the agents used the tools and how much time they saved.
 
-Both examples below use fictional companies and simulated data.
+I used fictional examples and simulated data for the projects below.
 
 [Connect with me on LinkedIn](https://www.linkedin.com/in/errusch/)
+
+[![Signal Desk, a tool for reviewing meeting notes](signal.svg)](https://errusch.github.io/requirements-analyst/)
+
+## Who can approve a $300 refund?
+
+The service desk says an agent can issue up to $500 without approval. Finance says $250. Before I write a test for either amount, I’d ask whether both teams are talking about the same kind of refund.
+
+[Signal Desk](https://errusch.github.io/requirements-analyst/) uses a small AI model in your browser to sort meeting notes. You can check the original wording as you edit the requirements and tests, then download a copy of your review. The [project files](https://github.com/errusch/requirements-analyst) explain how the model works and what it can miss.
 
 [![Midnight Cutover, an enterprise SaaS implementation](midnight.svg)](https://errusch.github.io/saas-implementation/)
 

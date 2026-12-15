@@ -1,40 +1,36 @@
-[![Eric Rusch · Business Systems Analyst · Implementation and automation](sorting-line.svg)](https://errusch.github.io/automation-roi/)
+[![Eric Rusch, Business Systems Analyst](sorting-line.svg)](https://errusch.github.io/automation-roi/)
 
-I started at Pitney Bowes troubleshooting logistics software. Later, I led the North American contact center migration and taught the people who would use the new system to write their own tests.
+I started at Pitney Bowes troubleshooting logistics software and eventually led our North American contact center migration from Avaya to Genesys PureConnect Cloud. Part of my job was planning how we’d test the new system with the agents who’d be using it every day.
 
-When we automated manual tasks, I built an Excel and VBA tracker to see how often people used the new tools and how much time they got back. Both projects below use fictional companies and synthetic data.
+On the automation side, I was the business decision maker for four to six projects at a time. I’d sit with the agents to see what they were doing manually and review problems with the developers during testing. I built a tracker in Excel with VBA so that after we went live, I could show executives each week how often the agents used the tools and how much time they saved.
 
-[Connect on LinkedIn](https://www.linkedin.com/in/errusch/) &nbsp; · &nbsp; [Automation dashboard](https://errusch.github.io/automation-roi/) &nbsp; · &nbsp; [ROI brief](https://errusch.github.io/automation-roi/case-study.pdf)
+Both examples below use fictional companies and simulated data.
 
-[![Midnight Cutover • Enterprise SaaS implementation • Run the launch review](midnight.svg)](https://errusch.github.io/saas-implementation/)
+[Connect with me on LinkedIn](https://www.linkedin.com/in/errusch/)
 
-## Would you go live with 34 of 36 tests passing?
+[![Midnight Cutover, an enterprise SaaS implementation](midnight.svg)](https://errusch.github.io/saas-implementation/)
 
-A shipment request changes hands at 11:58 p.m. The alert arrives eight minutes late. At another port, 28 open tickets are missing.
+## Moving three support teams to a new service desk
 
-**[Make the launch decision](https://errusch.github.io/saas-implementation/)** for three Great Lakes support desks. Choose who switches, [trace the late alert to its requirement](https://errusch.github.io/saas-implementation/#requirements/BR02) and rerun the failed tests. Then [check which desk still needs help](https://errusch.github.io/saas-implementation/#adoption) four weeks later.
+Milwaukee passed 11 out of 12 tests. The one that failed is enough for me to hold off on switching that team over. When an agent transfers a critical ticket to the next shift, the supervisor gets the alert eight minutes late.
 
-[Project brief · PDF](https://errusch.github.io/saas-implementation/brief.pdf) &nbsp; · &nbsp; [Implementation workbook · Excel](https://errusch.github.io/saas-implementation/implementation.xlsx) &nbsp; · &nbsp; [Project files](https://github.com/errusch/saas-implementation)
+Detroit is missing 28 open tickets. I’d start with Duluth, where all 3,600 tickets came over and every test passed. You can [see how the transfer was tested](https://errusch.github.io/saas-implementation/#requirements/BR02), [rerun the failed tests](https://errusch.github.io/saas-implementation/) or [check how the teams did after the switch](https://errusch.github.io/saas-implementation/#adoption).
 
-## You have $13,000 left. Which project gets it?
+[Project brief (PDF)](https://errusch.github.io/saas-implementation/brief.pdf) · [Implementation workbook (Excel)](https://errusch.github.io/saas-implementation/implementation.xlsx) · [Project files](https://github.com/errusch/saas-implementation)
 
-Imagine you run operations at Northline Distribution. You’ve committed $32,000 of a $45,000 budget to invoice matching and shipping labels. Two teams want the rest.
+## Deciding what to automate with $45,000
 
-**Pick a proposal** to see its setup cost and what you’d have to give up. Each estimate shows the first year’s net value using synthetic data.
+Once I set aside $32,000 for invoice matching and shipping labels, I have $13,000 left. Order entry would save more time than returns, but it costs $16,000 to set up. Dropping shipping labels to make room for it would cost us $7,580 in estimated value the first year.
 
 <p>
-  <a href="https://errusch.github.io/automation-roi/?pick=order"><img width="49%" src="order.svg" alt="Check the order entry proposal, with $9,950 in estimated net value"></a>
-  <a href="https://errusch.github.io/automation-roi/?pick=returns"><img width="49%" src="returns.svg" alt="Check the returns proposal, with $6,650 in estimated net value"></a>
+  <a href="https://errusch.github.io/automation-roi/?pick=order"><img width="49%" src="order.svg" alt="Compare order entry, with $9,950 in estimated net value"></a>
+  <a href="https://errusch.github.io/automation-roi/?pick=returns"><img width="49%" src="returns.svg" alt="Compare returns, with $6,650 in estimated net value"></a>
 </p>
 
-### A closer look at the decision
+Automating returns makes sense to me if the team uses the tool for 80% of eligible requests. [At 55%](https://errusch.github.io/automation-roi/?adoption=55), I’d keep the $13,000. You can [change the assumptions](https://errusch.github.io/automation-roi/) or [read the two-page analysis](https://errusch.github.io/automation-roi/case-study.pdf).
 
-- [Walk through an invoice exception](https://errusch.github.io/automation-roi/#workflows/invoice) · What should happen if the same invoice arrives twice?
-- [Inspect the SQL](https://github.com/errusch/automation-roi/blob/main/analysis/baseline.sql) · Which cases count toward the savings estimate?
-- [Try 55% adoption](https://errusch.github.io/automation-roi/?adoption=55) · Does your decision change when fewer people use the automation?
+I included the [invoice process map](https://errusch.github.io/automation-roi/#workflows/invoice) so you can see what happens if someone sends the same invoice twice. You can also check [which cases the SQL query excludes](https://github.com/errusch/automation-roi/blob/main/analysis/baseline.sql) from the savings estimate.
 
-### How I work
+## More about my work
 
-At Rusch Consulting, I interviewed clients, mapped how they worked and presented recommendations to executives. At Pitney Bowes, I served as the business decision maker on four to six automation projects at a time. I worked with frontline agents, reviewed defects with developers and reported results each week.
-
-**Tools** &nbsp; SQL · Excel/VBA · Power BI · Jira · Visio
+At Rusch Consulting, I interviewed stakeholders to find out where work was getting held up and presented my recommendations to executives. The tools I’ve used include Excel, VBA, Power BI, Jira and Visio.

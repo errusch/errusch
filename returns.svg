@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="100%" viewBox="0 0 580 262" role="img"><title>Returns | $6,650 net value</title>
+<rect x="0" y="0" width="580" height="262" fill="#b6c5ff" />
+<path d="M397 0L303 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M409 0L315 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M421 0L327 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M433 0L339 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M445 0L351 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M457 0L363 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M469 0L375 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M481 0L387 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M493 0L399 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M505 0L411 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M517 0L423 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M529 0L435 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M541 0L447 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M553 0L459 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M565 0L471 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M577 0L483 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M589 0L495 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M601 0L507 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M613 0L519 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M625 0L531 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M637 0L543 187" fill="none" stroke="#e2eaff" stroke-width="1.2" opacity=".55"/>
+<path d="M24 22h10l-4 19h-10Z" fill="#10142b" stroke="none" stroke-width="1" />
+<path d="M39 22h10l-4 19h-10Z" fill="#10142b" stroke="none" stroke-width="1" />
+<path d="M54 22h10l-4 19h-10Z" fill="#10142b" stroke="none" stroke-width="1" />
+<text x="78" y="39" font-family="Courier New,monospace" fill="#10142b" letter-spacing="1.5" font-size="20" font-weight="700" >BID 02</text>
+<text x="20" y="105" font-family="Arial,Helvetica,sans-serif" fill="#10142b" letter-spacing="-2.2" font-size="54" font-weight="700" >Returns</text>
+<text x="22" y="157" font-family="Arial,Helvetica,sans-serif" fill="#10142b" letter-spacing="-0.5" font-size="34" font-weight="700" >$6,650</text>
+<text x="145" y="156" font-family="Arial,Helvetica,sans-serif" fill="#10142b" letter-spacing="-0.5" font-size="24" font-weight="400" >net value</text>
+<g transform="translate(453 96)" >
+<g transform="scale(.92)">
+<path d="M-68 43L0 7 92 49 27 87Z" fill="#10142b" stroke="none" stroke-width="0" opacity=".17"/>
+<path d="M-68-18L0-53 68-18 0 17Z" fill="#e2eaff" stroke="#10142b" stroke-width="4" />
+<path d="M-68-18L0 17V85L-68 50Z" fill="#fff9eb" stroke="#10142b" stroke-width="4" />
+<path d="M0 17L68-18V50L0 85Z" fill="#778aea" stroke="#10142b" stroke-width="4" />
+<path d="M-42 -32L26 4 41-4 -27-39Z" fill="#10142b" stroke="none" stroke-width="1" />
+<path d="M26 4L41-4V17L26 25Z" fill="#10142b" stroke="none" stroke-width="1" />
+<path d="M-78-16C-96-78 -36-102 38-72L46-89 70-32 12-28 24-46C-31-69 -60-50 -63-9Z" fill="#fff9eb" stroke="#10142b" stroke-width="4" />
+<path d="M-55 22l19-7 19 26-12-6v23l-15-7V28Z" fill="#10142b" stroke="none" stroke-width="1" />
+</g>
+</g>
+<path d="M0 192L580 192" fill="none" stroke="#10142b" stroke-width="2" stroke-dasharray="6 6"/>
+<rect x="0" y="200" width="580" height="62" fill="#10142b" />
+<text x="24" y="240" font-family="Arial,Helvetica,sans-serif" fill="#fff9eb" letter-spacing="-0.3" font-size="26" font-weight="700" >See the numbers</text>
+<path d="M520 239L544 215M524 215H544V235" fill="none" stroke="#b6c5ff" stroke-width="4" />
+</svg>

@@ -1,39 +1,74 @@
-# Eric Rusch
+# Senior business systems analyst
 
-I started at Pitney Bowes troubleshooting logistics software. Later, when I led our North American move from Avaya to Genesys PureConnect Cloud, I taught the contact center teams how to turn their day-to-day work into test cases.
+I lead systems integrations at JW Strategy Partners. Before that I spent eight years at Pitney Bowes, where I led the North American move from Avaya to Genesys PureConnect Cloud and ran four to six automation projects at a time with Accenture.
 
-I managed four to six automation projects at a time with Accenture. The agents walked me through their work and we wrote job aids together. I worked with the developers to turn those job aids into process designs. After launch, I reported usage and time savings to executives every week.
+<a href="https://errusch.github.io/request-to-launch/status.html">
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="pictures/launch-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1179px)" srcset="pictures/launch-middle-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/launch-still.svg">
+  <source media="(max-width: 1011px)" srcset="pictures/launch-phone.svg">
+  <source media="(max-width: 1179px)" srcset="pictures/launch-middle.svg">
+  <img src="pictures/launch.svg" width="100%" alt="161 pages of a Florida city's software contract documents, with the passages behind 45 requirements marked in yellow. The marks fly off the pages and become 45 lines on a calendar of 28 weeks. On January 8, 5,941 of 403,030 files are missing after the records were moved, and go-live moves from February 2 to February 10. The second check passes on January 20. All 45 requirements pass, and the project closes on March 13, 2026. The picture is labeled dry run on paper.">
+</picture>
+</a>
 
-At Rusch Consulting, I led systems integrations and advised clients on where AI could help. [Connect with me on LinkedIn](https://www.linkedin.com/in/errusch/).
+## Request to Launch
 
-## Work samples
+One page of a Florida city's software contract says support is included in the license. Two pages later, the same contract charges $13,799.94 for it over Years 2 and 3.
 
-I built these examples with fictional companies and simulated data.
+My newest project is a tool that finds conflicts like that one before the work starts. It reads the customer's request, the vendor's proposal and the contract, and lists the requirements with the page each one came from. Then it follows them in Jira until every test has passed and keeps the deal in Salesforce up to date. A person approves each task before it goes to Jira, and only a person can mark a test as passed. I set those rules, and Claude Code wrote the code.
 
-### [Who can approve a $250 refund?](https://errusch.github.io/requirements-analyst/)
+The contract is public record. The picture above is my dry run of the launch on paper, with a data load that fails in January and a go-live that moves by six business days. You can [play it and stop at any week](https://errusch.github.io/request-to-launch/status.html), [see how the tool works](https://github.com/errusch/request-to-launch#readme) or open the [project plan](https://github.com/errusch/request-to-launch/blob/main/launch/01-project-plan.md), the [requirements traceability matrix](https://github.com/errusch/request-to-launch/blob/main/launch/02-requirements-traceability-matrix.md) and the [decision log](https://github.com/errusch/request-to-launch/blob/main/launch/03-issue-and-decision-log.md).
 
-The service desk says you need a manager for anything **over $250**. Finance says **$250 or more**. If the system asked for approval on a $300 refund, both teams would tell me it worked.
+## 5,941 files are missing. What would you do?
 
-Try changing the amount by a penny in [Signal Desk](https://errusch.github.io/requirements-analyst/). You can trace each rule back to the meeting and record who approved the final wording. I’d settle that question before asking a developer to automate it.
+It's January 8 in the dry run, and go-live is set for February 2. The city's records were just loaded into the new system, and the check failed. 5,941 of 403,030 files are missing, and 5,622 of those first came from an older system called Fortis. In a sample of 400 records, 11 are wrong, and the limit is 4.
 
-### [The alert that came eight minutes late](https://errusch.github.io/saas-implementation/#launch/D17)
+<details>
+<summary><b>Go live on February 2 and repair the records afterward</b></summary>
+<br>
 
-Milwaukee passed 11 of 12 tests. The one that failed happened at shift change.
+A document's type decides how long the city has to keep it. A record with the wrong type could be destroyed too early. The City Clerk also decided in October that nothing goes live with a serious defect open.
+</details>
 
-[![The critical ticket opened at 23:50 UTC. After a transfer at 23:58, the system restarted the clock. The alert due at 00:05 arrived at 00:13.](alert-timeline.svg)](https://errusch.github.io/saas-implementation/#launch/D17)
+<details>
+<summary><b>Load only the 5,941 missing files</b></summary>
+<br>
 
-I’d keep Milwaukee on email until the next supervisor gets the alert at the original deadline. Detroit still has 28 missing tickets. Duluth accounted for all 3,600 and passed every test, so I’d start there.
+The 5,622 from Fortis can't go in yet. Fortis stored document types as codes, and the table that explains the codes wasn't exported. The other 319 were damaged before the move. The wrong records would stay wrong.
+</details>
 
-[Choose the desks that can switch tonight](https://errusch.github.io/saas-implementation/) or [check when each team can take over support](https://errusch.github.io/saas-implementation/#adoption). The [launch brief](https://errusch.github.io/saas-implementation/brief.pdf) and [Excel workbook](https://errusch.github.io/saas-implementation/implementation.xlsx) include the evidence behind that call.
+<details>
+<summary><b>Load all 41,206 files from Fortis again</b></summary>
+<br>
 
-### [Would I spend the last $13,000 on returns?](https://errusch.github.io/automation-roi/?adoption=60)
+The dry run takes this one. Go-live moves six business days. The city pays $2,100 for the 14 hours it takes to get the table and match its codes, and the vendor does the second load at its own cost. The next check finds 2 wrong records in 400, and all seven departments go live on February 10. The 319 damaged files are public records too, so the City Clerk keeps them in a closed folder with a list.
 
-Invoice matching and shipping labels cost $32,000 of the $45,000 setup budget. A return takes ten minutes by hand. If the team uses the tool on 60% of eligible returns, getting that down to three minutes adds about $1,138 in first-year value after costs.
+[See how that week looked](https://errusch.github.io/request-to-launch/status.html#2026-01-09)
+</details>
 
-[Make it four minutes](https://errusch.github.io/automation-roi/?adoption=60&minutes=6) and we’re $1,225 short. Before spending the money, I’d time a few returns all the way through the final check. The [business case](https://errusch.github.io/automation-roi/case-study.pdf) explains how I’d run the pilot.
+## At JW Strategy Partners
 
-### [Who follows up with Northwind?](https://github.com/errusch/agent-deployment-readiness-lab)
+I interview employees at small and midsize organizations to find out where work slows down, map their processes and compare what they need with the software they already have. Then I present the options to executives and lead the integration from requirements through rollout.
 
-Northwind’s onboarding request names the person who manages the account. It never says who at Northwind can answer questions. The agent can flag the missing contact. The account owner still has to find the right person.
+I also implement AI tools. For an agent that revises sales materials I wrote the approval rules, so a person reviews every price change it proposes. I built a knowledge base that puts official sources first and flags information that conflicts, and I tested its updates to make sure searches still found the right sources.
 
-The [offline example](https://github.com/errusch/agent-deployment-readiness-lab#run-the-example-offline) shows what the reviewer gets. My [pilot plan](https://github.com/errusch/agent-deployment-readiness-lab/blob/main/docs/pilot.md) compares that work with a basic field check and a manual review.
+## At Pitney Bowes
+
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="pictures/hours-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1179px)" srcset="pictures/hours-middle-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/hours-still.svg">
+  <source media="(max-width: 1011px)" srcset="pictures/hours-phone.svg">
+  <source media="(max-width: 1179px)" srcset="pictures/hours-middle.svg">
+  <img src="pictures/hours.svg" width="100%" alt="A calendar of eight-hour workdays, one square for each day of manual work the automations took over. The squares fill one person's whole year and a second person's until August. That's 3,300 hours and $124,000 in effort a year.">
+</picture>
+</p>
+
+The people who did this work walked me through it, and we wrote job aids together. While Accenture's developers built the automations, I met with them every day to answer questions and make the business decisions. After launch, a tracker I built in Excel measured how much each automation was used and what it saved, and I reported the results to executives every week.
+
+For the move to Genesys I trained employees to write the test cases for their own teams, and I led user acceptance testing in Jira through a successful go-live.
+
+I'm looking for a senior business analyst or implementation role. [Connect with me on LinkedIn](https://www.linkedin.com/in/errusch/).

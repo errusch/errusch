@@ -12,17 +12,6 @@ I sat with the frontline agents to understand their workflow, and we wrote job a
 
 After go-live, I tracked the metrics in Excel and shared the results with the stakeholders every week. In total, the automations saved more than 3,300 hours of manual work a year, worth $124,000.
 
-<p>
-<picture>
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="pictures/hours-phone-still.svg">
-  <source media="(prefers-reduced-motion: reduce) and (max-width: 1179px)" srcset="pictures/hours-middle-still.svg">
-  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/hours-still.svg">
-  <source media="(max-width: 1011px)" srcset="pictures/hours-phone.svg">
-  <source media="(max-width: 1179px)" srcset="pictures/hours-middle.svg">
-  <img src="pictures/hours.svg" width="100%" alt="A calendar with one square for each eight-hour workday the automations saved in a year. The squares fill one person's whole year and a second person's year until August. The total is 3,300 hours, worth $124,000 a year.">
-</picture>
-</p>
-
 Another project I worked on there was our North American contact center's move from Avaya to Genesys PureConnect Cloud. I led user acceptance testing through go-live and trained employees to write the test cases for their teams.
 
 ## JW Strategy Partners

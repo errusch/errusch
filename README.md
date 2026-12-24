@@ -6,7 +6,7 @@ I spent eight years at Pitney Bowes, and now I lead systems integrations at JW S
 
 I started in technical support, where I deployed hardware and software for customers, trained their users and helped them after launch. In 2019, I became the lead for business systems and global process support, and I reviewed business policies and processes with agents and supervisors in several business units.
 
-My favorite projects there were the automations I managed with Accenture, because I got to work with both the business and the technical team. We used Automation Anywhere to take manual steps off our back office and client success agents. I had four to six projects going at a time.
+My favorite projects there were the automations I managed with Accenture, because I got to work with both the business and the technical team. We used Automation Anywhere to take over manual keystrokes for our back office and client success agents. I had four to six projects going at a time.
 
 I sat with the frontline agents to understand their workflow, and we wrote job aids together. Then I met with Accenture's developers every day and led them in creating the process design documents. After they built the automation in the test environment, we reviewed it for defects and held a demo for the stakeholders. Once they approved it, I led user acceptance testing, the controlled release and go-live.
 

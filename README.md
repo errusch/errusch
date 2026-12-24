@@ -6,11 +6,20 @@ I spent eight years at Pitney Bowes, and now I lead systems integrations at JW S
 
 I started in technical support, where I deployed hardware and software for customers, trained their users and helped them after launch. In 2019, I became the lead for business systems and global process support, and I reviewed business policies and processes with agents and supervisors in several business units.
 
-My favorite projects there were the automations I managed with Accenture, because I got to work with both the business and the technical team. We used Automation Anywhere to take over manual keystrokes for our back office and client success agents. I had four to six projects going at a time.
+My favorite projects there were the automations I managed with Accenture, because I got to work with both the business and the technical team. We used Automation Anywhere to take over manual keystrokes for our back office and client success agents. I had four to six projects going at a time, and these are the steps we followed.
 
-I sat with the frontline agents to understand their workflow, and we wrote job aids together. Then I met with Accenture's developers every day and led them in creating the process design documents. After they built the automation in the test environment, we reviewed it for defects and held a demo for the stakeholders. Once they approved it, I led user acceptance testing, the controlled release and go-live.
+<p>
+<picture>
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1011px)" srcset="pictures/steps-phone-still.svg">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 1179px)" srcset="pictures/steps-middle-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="pictures/steps-still.svg">
+  <source media="(max-width: 1011px)" srcset="pictures/steps-phone.svg">
+  <source media="(max-width: 1179px)" srcset="pictures/steps-middle.svg">
+  <img src="pictures/steps.svg" width="100%" alt="A process map of an automation project with a row each for the agents, Accenture's developers and the stakeholders. One line runs through seven steps. Discovery (agents): I sat with them to learn their workflow, and we wrote job aids together. Process design (developers): We met every day, and I led them in turning the job aids into a process design document. Build (developers): They built the automation in the test environment, and we reviewed it for defects. Demo (stakeholders): I showed them the automation, and they approved it for testing. UAT (stakeholders): I led user acceptance testing with test cases and scripts. Go-live (agents): After a controlled release, the automation took over their manual keystrokes. Results (stakeholders): I shared the metrics every week in an Excel dashboard.">
+</picture>
+</p>
 
-After go-live, I tracked the metrics in Excel and shared the results with the stakeholders every week. In total, the automations saved more than 3,300 hours of manual work a year, worth $124,000.
+The dashboard showed that the automations saved more than 3,300 hours of manual work a year, worth $124,000.
 
 Another project I worked on there was our North American contact center's move from Avaya to Genesys PureConnect Cloud. I led user acceptance testing through go-live and trained employees to write the test cases for their teams.
 
@@ -20,7 +29,7 @@ Our clients are small and midsize organizations. I ask the people who do the wor
 
 I also look for tasks that employees repeat every day and set up AI tools for them. I wrote the approval rules for an AI agent that revised sales materials, and a person had to review any price change it proposed. I built a knowledge base that puts official sources first and flags conflicting information.
 
-For our own team, I designed a tool that scores the operational risk of a business before an investment. We based the scoring rules on stakeholder interviews and data on similar businesses.
+For our own team, I designed a tool that scores the operational risk of a business. We based the scoring rules on stakeholder interviews and data on similar businesses.
 
 ## My latest project: Request to Launch
 
